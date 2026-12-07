@@ -2,13 +2,13 @@ import pinoHttp from 'pino-http';
 import { logger } from '../config/logger.js';
 
 /**
- * requestLogger — structured per-request logging. Redacts cookie/auth
- * headers even though this app has no auth today, so the middleware stays
- * safe if headers are ever added later. Skips noisy health-check logs.
+ * requestLogger — structured per-request logging. Request headers are not
+ * written to logs because platforms such as Vercel may add credentials and
+ * proxy signatures. Skips noisy health-check logs.
  */
 export const requestLogger = pinoHttp({
   logger,
-  redact: ['req.headers.cookie', 'req.headers.authorization'],
+  redact: ['req.headers'],
   autoLogging: {
     ignore: (req) => req.url === '/health',
   },

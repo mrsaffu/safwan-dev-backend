@@ -8,6 +8,7 @@ import { requestLogger } from './middleware/requestLogger.js';
 import { generalLimiter } from './middleware/rateLimiter.js';
 import { notFoundHandler } from './middleware/notFoundHandler.js';
 import { errorHandler } from './middleware/errorHandler.js';
+import { ApiResponse } from './utils/ApiResponse.js';
 
 import healthRoutes from './routes/health.routes.js';
 import v1Routes from './routes/v1/index.js';
@@ -87,6 +88,15 @@ app.use(
 /* =========================================================
    HEALTH CHECK
    ========================================================= */
+
+app.get('/', (_req, res) =>
+  ApiResponse.ok(res, {
+    name: 'Safwan Ahmad Portfolio API',
+    version: 'v1',
+    health: '/health',
+    api: env.apiPrefix,
+  })
+);
 
 app.use('/health', healthRoutes);
 

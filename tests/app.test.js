@@ -36,6 +36,17 @@ test('health endpoint returns an operational status envelope', async () => {
   );
 });
 
+test('root endpoint identifies the API and its health route', async () => {
+  const response = await fetch(`${baseUrl}/`);
+  const payload = await response.json();
+
+  assert.equal(response.status, 200);
+  assert.equal(payload.success, true);
+  assert.equal(payload.data.name, 'Safwan Ahmad Portfolio API');
+  assert.equal(payload.data.health, '/health');
+  assert.equal(payload.data.api, '/api/v1');
+});
+
 test('API root identifies the current API version', async () => {
   const response = await fetch(`${baseUrl}/api/v1`);
   const payload = await response.json();
