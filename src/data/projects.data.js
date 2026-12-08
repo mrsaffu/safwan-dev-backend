@@ -405,7 +405,7 @@ Overall, the project demonstrates how gamification and SCORM integration can tra
     featured: true,
     liveUrl: null,
     githubUrl: null,
-    order: 6,
+    order: 5,
 
     stats: [
       { value: 'Interactive', label: 'Data Visualization' },
@@ -502,7 +502,7 @@ Overall, the dashboard demonstrates how interactive data visualization can simpl
     featured: true,
     liveUrl: null,
     githubUrl: null,
-    order: 5,
+    order: 6,
 
     stats: [
       { value: '3 Roles', label: 'Role-Based Access' },
@@ -677,6 +677,68 @@ Overall, the application aims to make second-hand car exploration more organized
       'Organized vehicle information for easier browsing and evaluation.',
       'Created a foundation for extending marketplace functionality.',
       'Applied modern web development concepts to an automotive marketplace use case.',
+    ],
+  },
+  {
+    slug: 'safwan-portfolio-website',
+    title: 'Personal Portfolio Website',
+    category: 'Personal',
+    eyebrow: 'Developer Portfolio & Project Showcase',
+    shortDescription:
+      'A responsive full-stack portfolio presenting projects, skills, experience, and contact options in one place.',
+    description:
+      'A full-stack portfolio application built to present development projects, skills, professional experience, and contact information through a responsive, accessible interface.',
+    liveDemo: null,
+    viewCode: null,
+    heroImage: null,
+    technologies: ['React', 'Vite', 'CSS Modules', 'Framer Motion', 'Node.js', 'Express.js'],
+    featured: false,
+    liveUrl: null,
+    githubUrl: null,
+    order: 8,
+    goal:
+      'Create a clear and maintainable home for project work, professional background, technical skills, and ways to get in touch.',
+    overviewDetails: `The Personal Portfolio Website is a full-stack application that brings project work, skills, experience, and contact information together in one responsive site.
+
+The frontend uses React, React Router, CSS Modules, and Framer Motion to organize pages into reusable sections and provide focused navigation and subtle transitions. A Node.js and Express API supplies project, skills, experience, and other portfolio content.
+
+The application includes project listings and detail pages, searchable content, responsive layouts, accessible interaction states, and a dedicated contact flow. Its feature-based structure keeps page components and their styles organized for ongoing updates.`,
+    keyFeatures: [
+      {
+        title: 'Project Showcase',
+        description: 'Browse project summaries, technology stacks, and detailed case studies',
+      },
+      {
+        title: 'Responsive Pages',
+        description: 'Use the portfolio comfortably across desktop, tablet, and mobile',
+      },
+      {
+        title: 'Content API',
+        description: 'Serve portfolio sections from a Node.js and Express backend',
+      },
+      {
+        title: 'Contact Flow',
+        description: 'Reach out through the dedicated contact page and form',
+      },
+    ],
+    techStackDetailed: [
+      { name: 'React', role: 'Frontend' },
+      { name: 'React Router', role: 'Navigation' },
+      { name: 'CSS Modules', role: 'Styling' },
+      { name: 'Framer Motion', role: 'Animation' },
+      { name: 'Node.js', role: 'Runtime' },
+      { name: 'Express.js', role: 'API Framework' },
+      { name: 'MongoDB', role: 'Data Storage' },
+    ],
+    challenges: [
+      'Organizing multiple portfolio sections into a maintainable feature-based structure.',
+      'Keeping the visual system consistent across routes and screen sizes.',
+      'Connecting the frontend to API-driven content while preserving clear loading and error states.',
+    ],
+    results: [
+      'Created a single destination for project and professional information.',
+      'Added reusable page and interface components for ongoing content updates.',
+      'Made the portfolio usable across desktop, tablet, and mobile screen sizes.',
     ],
   },
 ];
