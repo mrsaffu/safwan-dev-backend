@@ -2,6 +2,66 @@
 
 export const projects = [
   {
+    slug: 'kidsberry-e-commerce-application',
+    title: 'Kidsberry E-commerce Application',
+    category: 'E-commerce',
+    eyebrow: 'Kids Fashion Online Store',
+    shortDescription:
+      'A live children’s fashion storefront with product discovery, detailed item pages, variant selection, and a shopping cart.',
+    description:
+      'An online retail experience for browsing children’s clothing, narrowing product lists, reviewing item details and options, and moving through a cart-based shopping journey.',
+    liveDemo: 'https://kidsberry.in/',
+    viewCode: null,
+    heroImage: null,
+    technologies: [],
+    featured: true,
+    liveUrl: 'https://kidsberry.in/',
+    githubUrl: null,
+    order: 2,
+    visualsLabel: 'Application Screenshots',
+    stats: [
+      { value: 'Catalog', label: 'Product Discovery' },
+      { value: 'Variants', label: 'Size & Color Options' },
+      { value: 'Storefront', label: 'Live Shopping Experience' },
+    ],
+    goal:
+      'Provide parents and caregivers with a clear online path to discover children’s apparel, evaluate product options, and manage items in a shopping cart.',
+    overviewDetails: `Kidsberry is a live e-commerce storefront for children’s fashion. The reviewed customer journey begins with a product-led homepage, continues into catalog listings, and provides dedicated product pages where shoppers can inspect product imagery, select available size and color options, review product information, and adjust quantity.
+
+The catalog includes product discovery controls, including a best-seller listing, while product detail pages bring purchase information together with delivery pincode entry, return information, customer reviews, and recommended products. A cart page provides the next step in the shopper journey; the captured cart view was empty during review.
+
+The available public storefront makes the customer-facing functionality observable, but no project repository or implementation documentation was supplied. As a result, the internal frontend framework, commerce platform configuration, catalog administration tools, payment provider, and backend architecture could not be verified and are intentionally not claimed here.
+
+The project’s objective is to present children’s clothing in an organized, approachable storefront and guide customers from discovery to product evaluation and cart review.`,
+    keyFeatures: [
+      { title: 'Product Discovery', description: 'Browse children’s clothing through product listings and best-seller views' },
+      { title: 'Product Details', description: 'Review product imagery, descriptions, available sizes, and color options' },
+      { title: 'Shopping Cart', description: 'Continue from product browsing to a dedicated cart page' },
+      { title: 'Purchase Information', description: 'Review quantity, delivery pincode, return information, and customer reviews' },
+      { title: 'Related Products', description: 'Explore recommendations from a product detail page' },
+    ],
+    techStackDetailed: [
+      { name: 'Not publicly disclosed', role: 'The storefront source repository and implementation details were not available for verification' },
+    ],
+    screenshots: [
+      { title: 'Store Homepage', description: 'Live storefront landing page and featured product presentation' },
+      { title: 'Product Listings', description: 'Best-seller catalog view with product discovery controls' },
+      { title: 'Product Details', description: 'Live item page showing imagery, size and color choices, and purchase information' },
+      { title: 'Shopping Cart', description: 'Live cart page as observed during review; it contained no items' },
+    ],
+    challenges: [
+      'Reviewing the complete shopper journey across catalog, product detail, and cart pages.',
+      'Organizing product information and selectable product options so shoppers can evaluate an item before adding it to a cart.',
+      'Communicating delivery and return details alongside the product decision.',
+      'Separating verified storefront behavior from implementation details that are not publicly available.',
+    ],
+    results: [
+      'Documented the live storefront’s product discovery and cart journey with original page captures.',
+      'Presented product options and purchase information in a dedicated product detail experience.',
+      'Added an accurate technology disclosure instead of guessing the store’s platform or backend.',
+    ],
+  },
+  {
     slug: 'booth-management-system',
     title: 'Booth Management System',
     category: 'Full Stack',
@@ -10,14 +70,14 @@ export const projects = [
       'A political management platform with hierarchical geography, RBAC, and scalable APIs.',
     description:
       'A comprehensive political management platform with hierarchical geography, role-based access control, and scalable APIs to manage booths, members, and election workflows efficiently.',
-    liveDemo: 'https://your-live-demo-url.com',
+    liveDemo: null,
     viewCode: 'https://github.com/officeofab/booth-management-system',
-    heroImage: "/images/booth-management-system-dashboard.png",
+    heroImage: null,
 
     technologies: ['React', 'Node.js', 'MongoDB', 'RBAC'],
     featured: true,
     liveUrl: null,
-    githubUrl: null,
+    githubUrl: 'https://github.com/officeofab/booth-management-system',
     order: 1,
 
     stats: [
@@ -28,15 +88,16 @@ export const projects = [
 
     goal: 'To build a scalable, secure, and user-friendly platform that simplifies political organization management and improves ground-level coordination.',
 
-    overviewDetails: `The Booth Management System(BMS) is a full- stack political organization management platform designed to simplify geographical administration, user management, and booth - level coordination through a centralized interface.
+    visualsLabel: 'Application Screenshots',
+    overviewDetails: `The Booth Management System (BMS) is a full-stack political organization management platform designed to centralize geographic administration, user management, and booth-level coordination.
 
-    The platform organizes electoral geography into a structured hierarchy: State → Lok Sabha → District → Vidhan Sabha → Block → Panchayat → Booth.This enables systematic geographical management and connects users with their respective administrative areas.
+The application models electoral geography as a hierarchy from State through Lok Sabha, District, Vidhan Sabha, Block, Panchayat, and Booth. This structure helps administrators assign people and operational responsibilities to the correct area while keeping records connected to their administrative context.
 
-    Built with React.js, Node.js, Express.js, and MongoDB, the system uses RESTful APIs for data management and JWT - based authentication with OTP verification.Role - Based Access Control(RBAC) supports multiple user roles, helping ensure that access to resources and operations aligns with assigned responsibilities.
+Built with React.js, Node.js, Express.js, and MongoDB, the system exposes REST APIs for project data and uses JWT authentication with OTP verification. Role-Based Access Control (RBAC) provides role-specific access to resources and administrative workflows.
 
-   Key capabilities include geographical management, user administration, role - based permissions, dynamic assignments, and operational reporting.The modular architecture provides a foundation for maintainability, data consistency, and future scalability.
+Its core workflows cover geographic management, member administration, role and permission setup, dynamic assignments, and operational reporting. The modular application structure keeps these workflows organized and provides a foundation for maintaining data consistency as the managed geography and membership grow.
 
-  Overall, BMS aims to improve administrative efficiency, simplify organizational workflows, and strengthen coordination across different levels of political organization.`,
+The project’s objective is to reduce fragmented administrative work and give teams a shared view of organizational records, assignments, and activity across multiple levels.`,
 
     keyFeatures: [
       {
@@ -81,6 +142,7 @@ export const projects = [
       { title: 'Geography Management', description: 'Manage state, district, assembly and booths' },
       { title: 'Member Management', description: 'Add and manage members' },
       { title: 'Role & Permissions', description: 'Control access with different roles' },
+      { title: 'Management Suite', description: 'Combined view of the booth and administrative management workflows' },
     ],
 
     challenges: [
@@ -97,6 +159,7 @@ export const projects = [
       'Positive feedback from users and stakeholders.',
     ],
   },
+
   {
     slug: 'al-qalam-academy-web-application',
     title: 'Al-Qalam Academy Web Application',
@@ -108,13 +171,13 @@ export const projects = [
       'A modern educational web application designed to present Al-Qalam Academy’s academic programs, faculty profiles, admissions information, school events, campus gallery, and institutional activities through an interactive and responsive interface.',
     liveDemo: 'https://al-qalam-academy.vercel.app/',
     viewCode: 'https://github.com/mrsaffu/Al-Qalam-Academy-Web-Application',
-    heroImage: '/images/al-qalam-academy-dashboard.png',
+    heroImage: null,
 
-    technologies: ['React', 'JavaScript', 'CSS', 'Vite', 'React Router', 'Framer Motion'],
+    technologies: ['React', 'JavaScript', 'Vite', 'CSS', 'React Router DOM', 'Framer Motion', 'Axios', 'React Hook Form', 'React Toastify', 'Lucide React'],
     featured: true,
-    liveUrl: null,
-    githubUrl: null,
-    order: 2,
+    liveUrl: 'https://al-qalam-academy.vercel.app/',
+    githubUrl: 'https://github.com/mrsaffu/Al-Qalam-Academy-Web-Application',
+    order: 3,
 
     stats: [
       { value: 'Responsive', label: 'Multi-Device Experience' },
@@ -124,13 +187,14 @@ export const projects = [
 
     goal: 'To establish a professional digital presence for Al-Qalam Academy by making academic information, admissions details, faculty profiles, and school activities easily accessible to students, parents, and visitors.',
 
-    overviewDetails: `The Al-Qalam Academy Web Application is a responsive educational platform designed to establish a strong digital presence for the institution and provide easy access to essential school information.
+    visualsLabel: 'Application Screenshots',
+    overviewDetails: `The Al-Qalam Academy Web Application is a responsive educational website that gives students, parents, and visitors a central place to learn about the institution and its programs.
 
-The application organizes academic programs, curriculum details, faculty profiles, admissions information, school events, testimonials, and campus galleries into a structured and user-friendly interface.
+The site organizes academic information, admissions guidance, faculty profiles, school activities, testimonials, and campus imagery into dedicated pages. The public repository describes a client/server/shared project layout, while the documented technologies focus on the React and Vite site. The server runtime and API details are not documented clearly enough to list additional backend technologies here.
 
-Built with React.js, JavaScript, Vite, CSS, React Router, and Framer Motion, the application uses reusable components, responsive layouts, client-side navigation, and smooth animations to deliver a consistent experience across desktop, tablet, and mobile devices.
+The frontend is built with React, JavaScript, Vite, CSS, React Router DOM, and Framer Motion. Axios, React Hook Form, React Toastify, and Lucide React support the repository’s request, form, feedback, and icon interface needs. Reusable page sections and client-side navigation keep the information architecture consistent across the site.
 
-Its modular frontend architecture supports maintainability, organized content presentation, and future enhancements. The platform provides a centralized online destination for students, parents, and visitors to explore the academy's educational offerings and institutional activities.`,
+The responsive layouts support browsing across desktop, tablet, and mobile sizes. The project’s objective is to make school information easier to discover and provide the academy with a polished online presence that can be extended as programs and announcements change.`,
 
     keyFeatures: [
       {
@@ -166,16 +230,23 @@ Its modular frontend architecture supports maintainability, organized content pr
       { name: 'CSS3', role: 'Styling & Responsive Design' },
       { name: 'React Router DOM', role: 'Routing' },
       { name: 'Framer Motion', role: 'Animations' },
+      { name: 'Axios', role: 'HTTP Requests' },
+      { name: 'React Hook Form', role: 'Form State & Validation' },
+      { name: 'React Toastify', role: 'Feedback Notifications' },
+      { name: 'Lucide React', role: 'Interface Icons' },
       { name: 'Vercel', role: 'Deployment' },
       { name: 'Git & GitHub', role: 'Version Control' },
     ],
 
-    // screenshots: [
-    //   { title: 'Dashboard', description: 'Homepage overview and key institutional information' },
-    //   { title: 'Academic Information', description: 'Curriculum details and educational programs' },
-    //   { title: 'Faculty & Admissions', description: 'Faculty profiles and admission-related information' },
-    //   { title: 'Events & Gallery', description: 'School activities, events, and campus photographs' },
-    // ],
+    screenshots: [
+      { title: 'Homepage', description: 'Live website homepage introducing the academy and its information architecture' },
+      { title: 'Academics', description: 'Academic programs and curriculum information' },
+      { title: 'Admissions', description: 'Admissions guidance and enrollment information' },
+      { title: 'Faculty', description: 'Faculty profiles and staff information' },
+      { title: 'Gallery', description: 'Campus and school imagery from the live website' },
+      { title: 'Activities', description: 'School activities and institutional programs' },
+      { title: 'Contact', description: 'Contact information and visitor enquiry section' },
+    ],
 
     challenges: [
       'Creating a responsive interface for multiple screen sizes.',
@@ -200,15 +271,16 @@ Its modular frontend architecture supports maintainability, organized content pr
       'A RESTful bus booking API with JWT authentication, seat reservations, booking management, and admin-controlled bus operations.',
     description:
       'A backend application built with Node.js, Express.js, and MongoDB to manage user authentication, bus search, seat reservations, booking cancellation, and administrative bus and route management through RESTful APIs.',
-    liveDemo: 'https://your-live-demo-url.com',
+    liveDemo: null,
     viewCode: 'https://github.com/mrsaffu/bus-booking-api',
-    heroImage: '/images/bus-booking-api-dashboard.png',
+    heroImage: null,
 
-    technologies: ['Node.js', 'Express.js', 'MongoDB', 'JWT', 'Docker'],
+    technologies: ['Node.js', 'Express.js', 'MongoDB', 'Mongoose', 'JWT', 'jsonwebtoken', 'bcryptjs', 'cookie-parser', 'cors', 'dotenv', 'Docker', 'Docker Compose', 'Postman', 'AWS EC2'],
     featured: true,
     liveUrl: null,
-    githubUrl: null,
-    order: 3,
+    githubUrl: 'https://github.com/mrsaffu/bus-booking-api',
+    order: 4,
+    visualsLabel: 'Illustrative API Workflows',
 
     stats: [
       { value: 'JWT', label: 'Authentication' },
@@ -261,7 +333,12 @@ Docker and Docker Compose configuration support containerized setup, while the i
       { name: 'MongoDB', role: 'Database' },
       { name: 'Mongoose', role: 'Data Modeling' },
       { name: 'JWT', role: 'Authentication' },
-      { name: 'Middleware', role: 'Request Processing & Authorization' },
+      { name: 'jsonwebtoken', role: 'Token Generation & Verification' },
+      { name: 'bcryptjs', role: 'Password Hashing' },
+      { name: 'cookie-parser', role: 'Cookie Parsing' },
+      { name: 'cors', role: 'Cross-Origin Request Configuration' },
+      { name: 'dotenv', role: 'Environment Configuration' },
+      { name: 'Nodemon', role: 'Development Server' },
       { name: 'Docker', role: 'Containerization' },
       { name: 'Docker Compose', role: 'Multi-Container Setup' },
       { name: 'Postman', role: 'API Testing' },
@@ -269,10 +346,10 @@ Docker and Docker Compose configuration support containerized setup, while the i
     ],
 
     screenshots: [
-      { title: 'API Documentation', description: 'Available endpoints, request parameters, and response formats' },
-      { title: 'Authentication APIs', description: 'Registration, login, and token refresh workflows' },
-      { title: 'Booking APIs', description: 'Bus search, seat reservation, cancellation, and booking history' },
-      { title: 'Admin APIs', description: 'Bus creation, bus updates, and route management endpoints' },
+      { title: 'Reservation API Architecture', description: 'Original illustrative view of the backend route groups; this project is an API and does not have a live customer frontend' },
+      { title: 'Seat Reservation Flow', description: 'Illustrative sequence for searching a trip, checking seats, reserving, and confirming a booking' },
+      { title: 'Booking Lifecycle', description: 'Illustrative booking status and history workflow' },
+      { title: 'Fleet Administration', description: 'Illustrative bus, route, and schedule administration workflow' },
     ],
 
     challenges: [
@@ -292,6 +369,71 @@ Docker and Docker Compose configuration support containerized setup, while the i
     ],
   },
   {
+    slug: 'bn-electricals-web-application',
+    title: 'BN Electricals Web Application',
+    category: 'Frontend Development',
+    eyebrow: 'Electrical Services & Company Website',
+    shortDescription:
+      'A multi-section company website presenting electrical services, leadership, completed work, customer feedback, and enquiry options.',
+    description:
+      'A public-facing electrical services website that introduces the company, organizes residential, commercial, and industrial offerings, showcases projects and gallery content, and provides a contact form for customer enquiries.',
+    liveDemo: 'https://bn-electricals-web.vercel.app/',
+    viewCode: 'https://github.com/mrsaffu/BN_ELECTRICALS_WEB',
+    heroImage: null,
+    technologies: ['React', 'Vite', 'styled-components', 'React Icons', 'React Slick', '@emailjs/browser'],
+    featured: true,
+    liveUrl: 'https://bn-electricals-web.vercel.app/',
+    githubUrl: 'https://github.com/mrsaffu/BN_ELECTRICALS_WEB',
+    order: 5,
+    visualsLabel: 'Application Screenshots',
+    stats: [
+      { value: 'Multi-section', label: 'Company Website' },
+      { value: '3 sectors', label: 'Service Coverage' },
+      { value: 'EmailJS', label: 'Enquiry Form Integration' },
+    ],
+    goal:
+      'Give prospective customers a single place to understand BN Electricals’ services, review examples of its work, and reach the team through the website.',
+    overviewDetails: `The BN Electricals Web Application is a public-facing website for an electrical contracting and engineering company. Its single-page layout introduces the business, explains its service offering, presents team profiles, and gives visitors direct ways to explore past work and contact the company.
+
+The reviewed site is organized into anchored sections for Home, About, Services, Projects, Gallery, Testimonials, and Contact. Service content covers maintenance and residential, commercial, and industrial electrical work. The contact section includes business information and a service enquiry form; the repository includes EmailJS integration for the browser-based form workflow.
+
+The source repository identifies a React and Vite frontend. React Icons supplies interface icons, styled-components provides component styling, and React Slick with Slick Carousel supports the carousel content. The architecture is a client-side company website; the reviewed repository does not provide evidence of a custom server API, so the project is presented as a frontend application.
+
+The site’s objective is to make the company’s services and work easy to understand, provide a consistent route to contact, and support a professional business presence across the major customer information sections.`,
+    keyFeatures: [
+      { title: 'Service Information', description: 'Present maintenance and residential, commercial, and industrial services' },
+      { title: 'Company & Team Profile', description: 'Introduce the business and its leadership and engineering team' },
+      { title: 'Project Showcase', description: 'Display completed electrical work in dedicated project and gallery sections' },
+      { title: 'Testimonials', description: 'Present customer feedback in a carousel-style section' },
+      { title: 'Contact Enquiries', description: 'Show business contact details and provide a service enquiry form with EmailJS integration' },
+      { title: 'Section Navigation', description: 'Move between key information areas through anchored site navigation' },
+    ],
+    techStackDetailed: [
+      { name: 'React', role: 'Frontend UI' },
+      { name: 'Vite', role: 'Development & Build Tool' },
+      { name: 'styled-components', role: 'Component Styling' },
+      { name: 'React Icons', role: 'Interface Icons' },
+      { name: 'React Slick', role: 'Carousel Components' },
+      { name: 'Slick Carousel', role: 'Carousel Styling & Behavior' },
+      { name: '@emailjs/browser', role: 'Contact Form Email Integration' },
+    ],
+    screenshots: [
+      { title: 'Full Website', description: 'Full-page capture of the live website, covering the homepage, company profile, services, projects, gallery, testimonials, and contact sections' },
+    ],
+    challenges: [
+      'Organizing company, service, project, and contact information into a single navigable site.',
+      'Maintaining a consistent visual system across sections with different content types.',
+      'Integrating a browser-based email enquiry flow into the contact section.',
+      'Presenting team, project, gallery, and testimonial content in a compact company website.',
+    ],
+    results: [
+      'Published a live website that brings business information and service enquiries together.',
+      'Created dedicated sections for service discovery, project examples, gallery content, and testimonials.',
+      'Connected the contact form to an EmailJS-based email workflow.',
+      'Added a full-page live-site capture that documents the complete section layout.',
+    ],
+  },
+  {
     slug: 'gamified-employee-induction-lms',
     title: 'Gamified Employee Induction LMS',
     category: 'Frontend Development',
@@ -300,15 +442,16 @@ Docker and Docker Compose configuration support containerized setup, while the i
       'A gamified employee induction application with interactive learning levels, quizzes, progress tracking, and SCORM 1.2 integration.',
     description:
       'An interactive employee onboarding and training application that combines progressive learning challenges, quizzes, scoring, badges, and completion certificates with SCORM 1.2 integration for Learning Management Systems.',
-    liveDemo: 'https://your-live-demo-url.com',
+    liveDemo: null,
     viewCode: 'https://github.com/mrsaffu/Gamified-Employee-Induction-LMS-SCORM-1.2-Compliant-',
-    heroImage: '/images/gamified-employee-induction-lms.png',
+    heroImage: null,
 
     technologies: ['React', 'JavaScript', 'Vite', 'Context API', 'SCORM 1.2', 'CSS'],
     featured: true,
     liveUrl: null,
-    githubUrl: null,
-    order: 4,
+    githubUrl: 'https://github.com/mrsaffu/Gamified-Employee-Induction-LMS-SCORM-1.2-Compliant-',
+    order: 6,
+    visualsLabel: 'Illustrative Project Views',
 
     stats: [
       { value: 'SCORM 1.2', label: 'LMS Integration' },
@@ -366,10 +509,10 @@ Overall, the project demonstrates how gamification and SCORM integration can tra
     ],
 
     screenshots: [
-      { title: 'Welcome & Mission Briefing', description: 'Introduction to the employee induction experience and learning journey' },
-      { title: 'Learning Challenges', description: 'Progressive learning levels with interactive games and knowledge checks' },
-      { title: 'Final Assessment', description: 'Timed video-based quiz with scoring and challenge completion' },
-      { title: 'Completion & Results', description: 'Final score, achievement summary, and certificate presentation' },
+      { title: 'Learning Journey', description: 'Illustrative view representing the employee induction learning journey' },
+      { title: 'Learning Levels', description: 'Illustrative view of progressive learning stages and checkpoints' },
+      { title: 'Knowledge Challenge', description: 'Illustrative view of a gamified quiz and knowledge check' },
+      { title: 'Completion & Results', description: 'Illustrative completion report, score, and certificate state' },
     ],
 
     challenges: [
@@ -397,15 +540,16 @@ Overall, the project demonstrates how gamification and SCORM integration can tra
       'An interactive analytics dashboard for monitoring fertilizer requirements, availability, and supply trends across Indian states.',
     description:
       'A React-based data visualization dashboard designed to analyze fertilizer demand and availability across states and time periods, featuring interactive charts, KPI cards, product-level filtering, and searchable data tables.',
-    liveDemo: 'https://your-live-demo-url.com',
+    liveDemo: null,
     viewCode: 'https://github.com/mrsaffu/Fylo-Assessment',
-    heroImage: '/images/fylo-fertilizer-dashboard.png',
+    heroImage: null,
 
     technologies: ['React', 'JavaScript', 'Recharts', 'AG Grid', 'CSS3'],
     featured: true,
     liveUrl: null,
-    githubUrl: null,
-    order: 5,
+    githubUrl: 'https://github.com/mrsaffu/Fylo-Assessment',
+    order: 7,
+    visualsLabel: 'Illustrative Project Views',
 
     stats: [
       { value: 'Interactive', label: 'Data Visualization' },
@@ -463,10 +607,10 @@ Overall, the dashboard demonstrates how interactive data visualization can simpl
     ],
 
     screenshots: [
-      { title: 'Dashboard Overview', description: 'Key metrics and a summary of fertilizer supply data' },
-      { title: 'Fertilizer Analysis', description: 'Comparative charts highlighting fertilizer requirements and availability' },
-      { title: 'Year & Month Trends', description: 'Interactive visualizations of supply patterns over time' },
-      { title: 'Product Data Table', description: 'Searchable, sortable, and filterable fertilizer records' },
+      { title: 'Supply Overview', description: 'Illustrative dashboard view for fertilizer supply analytics' },
+      { title: 'Fertilizer Analysis', description: 'Illustrative view of product requirement and availability comparisons' },
+      { title: 'Monthly Trends', description: 'Illustrative view of monthly fertilizer supply trends' },
+      { title: 'Supply Records', description: 'Illustrative view of searchable and filterable fertilizer records' },
     ],
 
     challenges: [
@@ -494,15 +638,16 @@ Overall, the dashboard demonstrates how interactive data visualization can simpl
       'A role-based appointment booking API that enables students to connect with teachers, schedule appointments, and manage academic consultations.',
     description:
       'A backend application built with Node.js, Express.js, and MongoDB to manage student registration, teacher discovery, appointment scheduling, availability, messaging, and administrative approvals through secure RESTful APIs.',
-    liveDemo: 'https://your-live-demo-url.com',
+    liveDemo: null,
     viewCode: 'https://github.com/mrsaffu/Student-Teacher-Booking-Appointment',
-    heroImage: '/images/student-teacher-booking-dashboard.png',
+    heroImage: null,
 
     technologies: ['Node.js', 'Express.js', 'MongoDB', 'Mongoose', 'JWT', 'bcryptjs'],
     featured: true,
     liveUrl: null,
-    githubUrl: null,
-    order: 6,
+    githubUrl: 'https://github.com/mrsaffu/Student-Teacher-Booking-Appointment',
+    order: 8,
+    visualsLabel: 'Illustrative API Workflows',
 
     stats: [
       { value: '3 Roles', label: 'Role-Based Access' },
@@ -561,10 +706,10 @@ Overall, the project provides a structured foundation for academic appointment m
     ],
 
     screenshots: [
-      { title: 'Authentication APIs', description: 'Registration, login, and token-based authentication workflows' },
-      { title: 'Teacher Management', description: 'Teacher creation, updates, deletion, and teacher discovery endpoints' },
-      { title: 'Appointment Management', description: 'Appointment booking, approval, cancellation, and history endpoints' },
-      { title: 'Availability & Messaging', description: 'Teacher availability configuration and student-teacher messaging APIs' },
+      { title: 'Appointment API Overview', description: 'Illustrative view of backend operations across student, teacher, and administrator roles' },
+      { title: 'Appointment Scheduling', description: 'Illustrative flow for teacher availability, appointment requests, and status changes' },
+      { title: 'Role-Based Access', description: 'Illustrative view of protected API workflows and role-specific permissions' },
+      { title: 'Consultation Coordination', description: 'Illustrative view of teacher discovery, appointments, and messaging workflows' },
     ],
 
     challenges: [
@@ -587,48 +732,47 @@ Overall, the project provides a structured foundation for academic appointment m
   {
     slug: 'second-hand-car-buying-application',
     title: 'Second-Hand Car Buying Application',
-    category: 'Full Stack',
+    category: 'Frontend Development',
     eyebrow: 'Automotive Marketplace Platform',
     shortDescription:
       'A used-car marketplace designed to help users explore vehicle listings, compare specifications, and connect with sellers.',
     description:
       'A web application for second-hand car discovery and buying, designed to organize vehicle listings, display car specifications and pricing, and simplify the process of finding suitable pre-owned vehicles through an intuitive interface.',
-    liveDemo: 'https://your-live-demo-url.com',
+    liveDemo: null,
     viewCode: 'https://github.com/mrsaffu/Second-hand_Car_Buying_Application',
-    heroImage: '/images/second-hand-car-buying-dashboard.png',
+    heroImage: null,
 
-    technologies: ['React', 'JavaScript', 'Node.js', 'Express.js', 'MongoDB'],
+    technologies: ['React', 'Vite', 'Tailwind CSS', 'Firebase Authentication', 'Firebase Firestore'],
     featured: true,
     liveUrl: null,
-    githubUrl: null,
-    order: 7,
+    githubUrl: 'https://github.com/mrsaffu/Second-hand_Car_Buying_Application',
+    order: 9,
+    visualsLabel: 'Illustrative Project Views',
 
     stats: [
       { value: 'User-Friendly', label: 'Browsing Experience' },
       { value: 'Vehicle Listings', label: 'Car Discovery' },
-      { value: 'Full Stack', label: 'Application Architecture' },
+      { value: 'Firebase', label: 'Managed Cloud Services' },
     ],
 
     goal: 'To simplify second-hand car discovery by providing a centralized platform where users can explore vehicle listings, review important specifications, compare available options, and make informed purchasing decisions.',
 
-    overviewDetails: `The Second-Hand Car Buying Application is a web-based automotive marketplace designed to simplify the process of discovering and evaluating pre-owned vehicles.
+    overviewDetails: `The Second-Hand Car Buying Application is a responsive used-car marketplace that supports both customer browsing and administrator listing workflows. Users can sign in, explore available vehicles, review car details, submit purchase requests, and track request status. Administrators can manage listings and review incoming requests from a dashboard.
 
-The platform focuses on presenting vehicle listings with relevant information such as make, model, price, year, and other available specifications. A structured browsing experience helps users explore available cars and identify options that match their requirements.
+The repository describes a React frontend built with Vite and Tailwind CSS. Firebase Authentication provides Google sign-in and role-aware access, while Firebase Firestore stores vehicle and purchase-request records. The project uses Firebase services directly rather than a custom Node.js or Express API.
 
-The application is intended to combine an interactive frontend with backend services for managing vehicle information and marketplace data. Its modular structure provides a foundation for extending listing management, search and filtering, user accounts, and seller interactions as required.
+The application separates the user and administrator experiences so each role can focus on the relevant vehicle and request workflows. Listing information, search and filtering, request status, and responsive layouts support the path from discovery to purchase enquiry.
 
-The project demonstrates the application of modern web development practices to an automotive use case, with an emphasis on clear information presentation, maintainable components, and a straightforward vehicle discovery experience.
-
-Overall, the application aims to make second-hand car exploration more organized and accessible through a centralized digital marketplace.`,
+The project’s objective is to make pre-owned vehicle discovery more organized while giving administrators a clear way to maintain listings and follow purchase requests. The local gallery images are labeled as illustrative views because no live deployment screenshot was available during this update.`,
 
     keyFeatures: [
       {
         title: 'Vehicle Listings',
-        description: 'Present available second-hand cars with relevant details and pricing',
+        description: 'Browse available second-hand cars and review their listing information',
       },
       {
         title: 'Car Details',
-        description: 'Display vehicle specifications and information to support purchasing decisions',
+        description: 'Review details for an individual car before submitting a purchase request',
       },
       {
         title: 'Vehicle Discovery',
@@ -636,7 +780,7 @@ Overall, the application aims to make second-hand car exploration more organized
       },
       {
         title: 'Search & Filtering',
-        description: 'Support vehicle discovery using relevant criteria where implemented',
+        description: 'Narrow the vehicle list using the available marketplace search and filtering controls',
       },
       {
         title: 'Responsive Interface',
@@ -644,25 +788,23 @@ Overall, the application aims to make second-hand car exploration more organized
       },
       {
         title: 'Vehicle Data Management',
-        description: 'Organize vehicle information for presentation and maintenance',
+        description: 'Allow administrators to maintain car listings and review purchase requests',
       },
     ],
 
     techStackDetailed: [
-      { name: 'React.js', role: 'Frontend UI Development' },
-      { name: 'JavaScript', role: 'Application Logic' },
-      { name: 'Node.js', role: 'Backend Runtime' },
-      { name: 'Express.js', role: 'Backend Framework' },
-      { name: 'MongoDB', role: 'Database' },
-      { name: 'REST APIs', role: 'Frontend-Backend Communication' },
-      { name: 'Git & GitHub', role: 'Version Control' },
+      { name: 'React', role: 'Frontend UI' },
+      { name: 'Vite', role: 'Development & Build Tool' },
+      { name: 'Tailwind CSS', role: 'Styling' },
+      { name: 'Firebase Authentication', role: 'Google Sign-In & Access' },
+      { name: 'Firebase Firestore', role: 'Vehicle & Request Data' },
     ],
 
     screenshots: [
-      { title: 'Home Page', description: 'Main interface introducing the vehicle marketplace' },
-      { title: 'Car Listings', description: 'Browse available second-hand vehicles and their details' },
-      { title: 'Vehicle Details', description: 'Explore individual car specifications and pricing' },
-      { title: 'Search & Discovery', description: 'Explore vehicle discovery controls and available filtering options' },
+      { title: 'Marketplace Overview', description: 'Illustrative view of the customer vehicle discovery experience' },
+      { title: 'Vehicle Listings', description: 'Illustrative view of listing summaries and search results' },
+      { title: 'Vehicle Details', description: 'Illustrative vehicle information and purchase request view' },
+      { title: 'Search & Filters', description: 'Illustrative view of vehicle search and available filter categories' },
     ],
 
     challenges: [
@@ -688,14 +830,15 @@ Overall, the application aims to make second-hand car exploration more organized
       'A responsive full-stack portfolio presenting projects, skills, experience, and contact options in one place.',
     description:
       'A full-stack portfolio application built to present development projects, skills, professional experience, and contact information through a responsive, accessible interface.',
-    liveDemo: null,
-    viewCode: null,
+    liveDemo: 'https://safcode.vercel.app/',
+    viewCode: 'https://github.com/mrsaffu/safwan-dev-frontend',
     heroImage: null,
-    technologies: ['React', 'Vite', 'CSS Modules', 'Framer Motion', 'Node.js', 'Express.js'],
+    technologies: ['React', 'Vite', 'React Router DOM', 'CSS Modules', 'Framer Motion', 'Lucide React', 'React Icons', 'Node.js', 'Express.js', 'MongoDB', 'Mongoose'],
     featured: false,
-    liveUrl: null,
-    githubUrl: null,
-    order: 8,
+    liveUrl: 'https://safcode.vercel.app/',
+    githubUrl: 'https://github.com/mrsaffu/safwan-dev-frontend',
+    order: 10,
+    visualsLabel: 'Application Screenshots',
     goal:
       'Create a clear and maintainable home for project work, professional background, technical skills, and ways to get in touch.',
     overviewDetails: `The Personal Portfolio Website is a full-stack application that brings project work, skills, experience, and contact information together in one responsive site.
@@ -723,12 +866,22 @@ The application includes project listings and detail pages, searchable content, 
     ],
     techStackDetailed: [
       { name: 'React', role: 'Frontend' },
-      { name: 'React Router', role: 'Navigation' },
+      { name: 'Vite', role: 'Development & Build Tool' },
+      { name: 'React Router DOM', role: 'Navigation' },
       { name: 'CSS Modules', role: 'Styling' },
       { name: 'Framer Motion', role: 'Animation' },
+      { name: 'Lucide React', role: 'Interface Icons' },
+      { name: 'React Icons', role: 'Interface Icons' },
       { name: 'Node.js', role: 'Runtime' },
       { name: 'Express.js', role: 'API Framework' },
-      { name: 'MongoDB', role: 'Data Storage' },
+      { name: 'MongoDB & Mongoose', role: 'Portfolio Data Storage & Modeling' },
+    ],
+    screenshots: [
+      { title: 'Homepage', description: 'Live portfolio homepage and introduction' },
+      { title: 'Projects', description: 'Live project listing and discovery section' },
+      { title: 'About', description: 'Professional background and experience section' },
+      { title: 'Skills', description: 'Technical skills and capability overview' },
+      { title: 'Contact', description: 'Contact information and enquiry form section' },
     ],
     challenges: [
       'Organizing multiple portfolio sections into a maintainable feature-based structure.',
